@@ -1,7 +1,7 @@
 
 
-                        term  ::=  argument<NO_WHITESPACE>( "^" (123) 
+                        term  ::=  argument<NO_WHITESPACE> ( "^" (123) 
                                                               
-                                                          | "_" (124) )<NO_WHITESPACE>argument  ;
+                                                           | "_" (124) ) ` <NO_WHITESPACE>argument  ;
 
 
